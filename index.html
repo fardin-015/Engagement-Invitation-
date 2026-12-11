@@ -5,10 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
   <meta name="theme-color" content="#FDF6F7" />
   <meta name="description" content="Engagement Ceremony & Lunch Reception of SK Firdousy & Md Ali Sareng — Sunday, December 20, 2026 at 1:00 PM | Tollygunge Adi Aurobindo Sangha, Kolkata" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="You’re Invited — SK Firdousy &amp; Md Ali Sareng" />
+  <meta property="og:description" content="Engagement Ceremony &amp; Lunch Reception · Sunday, 20 December 2026 · 1:00 PM · Tollygunge, Kolkata" />
   <title>SK Firdousy &amp; Md Ali Sareng | Engagement Ceremony</title>
 
   <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 
   <!-- Google Fonts: Cormorant Garamond, Great Vibes & Montserrat -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -509,6 +512,15 @@
       0% { height: 4px; }
       100% { height: 13px; }
     }
+    @keyframes routeFlow { to { stroke-dashoffset: -28; } }
+    @keyframes pinBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes pinPulse { 0% { r: 8; opacity: .55; } 100% { r: 26; opacity: 0; } }
+    .map-route { stroke-dasharray: 7 7; animation: routeFlow 1.6s linear infinite; }
+    .map-pin { animation: pinBob 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+    .map-pulse { animation: pinPulse 2.2s ease-out infinite; }
+    @keyframes nudgeShake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+    .input-error { border-color: #A0415F !important; animation: nudgeShake .35s ease; }
+    @media (prefers-reduced-motion: reduce) { .map-route, .map-pin, .map-pulse, .foil-text-couple, .foil-badge-shimmer::after, .input-error { animation: none !important; } html { scroll-behavior: auto !important; } }
   </style>
 </head>
 
@@ -920,111 +932,86 @@
            3. INTERACTIVE VENUE & NAVIGATION CARD (TOLLYGUNGE ADI AUROBINDO SANGHA)
            ================================================================= -->
       <section class="editorial-card rounded-[28px] p-6 sm:p-7 text-center reveal-section">
-        <div class="w-12 h-12 mx-auto rounded-full bg-blush-50 border border-champagne/55 flex items-center justify-center shadow-sm">
-          <svg class="w-5 h-5 text-champagne-deep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.686-7-11a7 7 0 1114 0c0 5.314-7 11-7 11z" />
-            <circle cx="12" cy="10" r="2.5" />
+        <p class="font-sans text-[10px] uppercase tracking-[0.28em] text-blush-700 font-medium">Location</p>
+        <h2 class="mt-1 font-serif text-3xl sm:text-4xl font-semibold text-blush-900">How to Reach</h2>
+
+        <a id="map-card" href="https://maps.app.goo.gl/PEhkCHRRGkyXnhfb9?g_st=ac" target="_blank" rel="noopener noreferrer" aria-label="Open venue in Google Maps"
+           class="block relative mt-5 rounded-2xl overflow-hidden border border-champagne/50 shadow-md active:scale-[0.99] transition">
+          <svg viewBox="0 0 360 240" class="w-full h-auto block" role="img" aria-label="Stylised map showing the route to the venue">
+            <rect width="360" height="240" fill="#FBEFF2"/>
+            <rect x="10" y="8" width="150" height="90" rx="10" fill="#F3E7D8"/>
+            <rect x="196" y="6" width="96" height="62" rx="10" fill="#F3E7D8"/>
+            <rect x="200" y="160" width="140" height="64" rx="10" fill="#F3E7D8"/>
+            <rect x="10" y="176" width="150" height="54" rx="10" fill="#F6DDE4"/>
+            <ellipse cx="86" cy="52" rx="46" ry="26" fill="#DCE8EE"/>
+            <ellipse cx="300" cy="196" rx="30" ry="18" fill="#E3EBDC"/>
+            <g fill="none" stroke="#fff" stroke-linecap="round">
+              <path d="M-10 126 Q120 112 200 142 T370 122" stroke-width="10"/>
+              <path d="M182 -10 L172 250" stroke-width="7"/>
+              <path d="M-10 206 L370 192" stroke-width="6"/>
+              <path d="M304 -10 L262 250" stroke-width="5"/>
+            </g>
+            <text x="22" y="28" font-family="Montserrat,sans-serif" font-size="9" letter-spacing="3" fill="#9A7A7F">TOLLYGUNGE</text>
+            <text x="270" y="126" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="7" letter-spacing="1.5" fill="#9A7A7F">RAJENDRA PRASAD COLONY</text>
+            <path class="map-route" d="M16 158 C70 146 118 172 170 150 S246 142 266 108" fill="none" stroke="#A0415F" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="16" cy="158" r="5" fill="#fff" stroke="#A0415F" stroke-width="2.5"/>
+            <circle class="map-pulse" cx="270" cy="103" r="8" fill="#A0415F"/>
+            <g class="map-pin">
+              <path d="M270 40c-13 0-23 10-23 23 0 17 23 40 23 40s23-23 23-40c0-13-10-23-23-23z" fill="#A0415F" stroke="#7E2F49" stroke-width="1"/>
+              <circle cx="270" cy="63" r="8.5" fill="#fff"/>
+            </g>
           </svg>
-        </div>
+          <div class="absolute left-3 bottom-3 max-w-[62%] text-left px-3.5 py-2.5 rounded-xl bg-white/90 border border-champagne/40 shadow">
+            <p class="font-serif text-base font-semibold leading-tight text-blush-900">Tollygunge Adi Aurobindo Sangha</p>
+            <p class="mt-0.5 font-sans text-[10px] tracking-wide text-blush-700">Tap to open in Maps</p>
+          </div>
+        </a>
 
-        <p class="mt-3 font-sans text-[10px] uppercase tracking-[0.28em] text-blush-700 font-medium">
-          The Venue
-        </p>
-        <h2 class="mt-1 font-serif text-2xl sm:text-3xl font-semibold text-blush-900">
-          Tollygunge Adi Aurobindo Sangha
-        </h2>
+        <h3 class="mt-6 font-serif text-2xl font-semibold text-blush-900">Tollygunge Adi Aurobindo Sangha</h3>
+        <p class="mt-1 font-serif text-lg text-blush-800">Block No. 3, Rajendra Prasad Colony, Tollygunge, Kolkata</p>
+        <p class="font-sans text-[11px] uppercase tracking-[0.2em] text-champagne-deep font-medium mt-1">West Bengal &bull; 700033</p>
+        <p class="mt-2 font-serif italic text-sm sm:text-base text-blush-700">The pin drops right beside the venue entrance</p>
 
-        <div class="mt-4 p-4 rounded-2xl bg-ivory border border-champagne/50 shadow-sm">
-          <p class="font-serif text-xl sm:text-2xl font-semibold text-blush-900">
-            Block No. 3, Rajendra Prasad Colony
-          </p>
-          <p class="font-serif text-lg text-blush-800 mt-0.5">
-            Tollygunge, Kolkata
-          </p>
-          <p class="font-sans text-[11px] uppercase tracking-[0.2em] text-champagne-deep font-medium mt-1.5">
-            West Bengal &bull; 700033
-          </p>
-        </div>
-
-        <!-- Helper Note for Exact Pin Right Beside Venue Entrance -->
-        <p class="mt-3 font-serif italic text-sm sm:text-base text-blush-700 flex items-center justify-center gap-1.5">
-          <svg class="w-3.5 h-3.5 text-champagne-deep shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="12" y1="16" x2="12" y2="12"></line>
-            <line x1="12" y1="8" x2="12.01" y2="8"></line>
-          </svg>
-          <span>Pin drops right beside the venue entrance</span>
-        </p>
-
-        <!-- Action Buttons: Copy Address & Direct Exact Google Maps Link -->
-        <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <button
-            id="copy-address-btn"
-            type="button"
-            class="py-3.5 px-4 rounded-xl bg-ivory hover:bg-blush-50 border border-champagne/65 text-blush-900 font-sans text-[11px] uppercase tracking-[0.16em] font-medium transition active:scale-[0.98] flex items-center justify-center gap-2 shadow-sm"
-          >
-            <svg class="w-4 h-4 text-champagne-deep shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-              <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
-            </svg>
+        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <a href="https://maps.app.goo.gl/PEhkCHRRGkyXnhfb9?g_st=ac" target="_blank" rel="noopener noreferrer"
+             class="py-3.5 px-4 rounded-full bg-[#A0415F] hover:bg-[#8E3753] text-white font-sans text-[11px] uppercase tracking-[0.16em] font-semibold transition active:scale-[0.98] flex items-center justify-center gap-2 shadow-md">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+            <span>Get Directions</span>
+          </a>
+          <button id="copy-address-btn" type="button"
+            class="py-3.5 px-4 rounded-full bg-transparent hover:bg-blush-50 border border-[#A0415F]/50 text-[#7E2F49] font-sans text-[11px] uppercase tracking-[0.16em] font-semibold transition active:scale-[0.98] flex items-center justify-center gap-2">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
             <span id="copy-address-text">Copy Address</span>
           </button>
-
-          <a
-            href="https://maps.app.goo.gl/PEhkCHRRGkyXnhfb9?g_st=ac"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="py-3.5 px-4 rounded-xl bg-blush-900 hover:bg-blush-800 text-blush-50 border border-blush-900 font-sans text-[11px] uppercase tracking-[0.16em] font-medium transition active:scale-[0.98] flex items-center justify-center gap-2 shadow-sm"
-          >
-            <svg class="w-4 h-4 text-champagne-light shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
-              <line x1="9" y1="3" x2="9" y2="18"></line>
-              <line x1="15" y1="6" x2="15" y2="21"></line>
-            </svg>
-            <span>Open in Google Maps</span>
-          </a>
         </div>
       </section>
 
-      <!-- =================================================================
-           4. WHATSAPP RSVP CONCIERGE CARD
-           ================================================================= -->
+      <!-- ================================================================
+           4. HOST & WHATSAPP RSVP
+           ================================================================ -->
       <section class="editorial-card rounded-[28px] p-6 sm:p-7 text-center reveal-section">
-        <p class="font-sans text-[10px] uppercase tracking-[0.28em] text-blush-700 font-medium">
-          Warmest Compliments &amp; RSVP
-        </p>
-        <h2 class="mt-1 font-serif text-2xl sm:text-3xl font-semibold text-blush-900">
-          Hosted By SK Fardin
-        </h2>
-        <p class="font-sans text-[11px] tracking-[0.2em] text-champagne-deep font-medium mt-0.5">
-          +91 81008 43549
-        </p>
+        <p class="font-sans text-[10px] uppercase tracking-[0.28em] text-blush-700 font-medium">With Warmest Compliments</p>
+        <h2 class="mt-1 font-serif text-2xl sm:text-3xl font-semibold text-blush-900">Kindly Respond</h2>
+        <p class="mt-1 font-serif italic text-base text-blush-700">Let us know you’re joining — just add your name.</p>
 
-        <!-- Clean, Compact RSVP Form -->
-        <form id="rsvp-form" class="mt-5 space-y-4 text-left">
+        <form id="rsvp-form" class="mt-5 space-y-4 text-left" novalidate>
           <div>
-            <label for="guest-name" class="block font-sans text-[10px] uppercase tracking-[0.18em] text-blush-800 font-medium mb-1.5">
-              Your Name
-            </label>
-            <input
-              id="guest-name"
-              type="text"
-              placeholder="Enter your name"
-              class="w-full px-4 py-3 rounded-xl bg-ivory border border-champagne/60 text-blush-900 placeholder-blush-700/40 font-serif text-lg focus:outline-none focus:border-blush-900"
-            />
+            <label for="guest-name" class="block font-sans text-[10px] uppercase tracking-[0.18em] text-blush-800 font-medium mb-1.5">Your Name</label>
+            <input id="guest-name" type="text" autocomplete="name" maxlength="60" enterkeyhint="send" placeholder="Enter your full name"
+              class="w-full px-4 py-3 rounded-xl bg-ivory border border-champagne/60 text-blush-900 placeholder-blush-700/40 font-serif text-lg focus:outline-none focus:border-blush-900" />
           </div>
-
-          <!-- One-Tap WhatsApp RSVP Submit -->
-          <button
-            type="submit"
-            class="w-full py-4 px-5 rounded-xl bg-blush-900 hover:bg-blush-800 text-blush-50 font-sans text-[11px] uppercase tracking-[0.2em] font-medium shadow-md transition active:scale-[0.98] flex items-center justify-center gap-2.5"
-          >
-            <svg class="w-4 h-4 text-emerald-300 shrink-0" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.126.556 4.124 1.533 5.859l-1.533 5.603 5.747-1.507c1.693.922 3.631 1.445 5.693 1.445 6.627 0 12-5.373 12-12s-5.373-11.4-11.44-11.4z"/>
-            </svg>
+          <button type="submit"
+            class="w-full py-4 px-5 rounded-xl bg-blush-900 hover:bg-blush-800 text-blush-50 font-sans text-[11px] uppercase tracking-[0.2em] font-medium shadow-md transition active:scale-[0.98] flex items-center justify-center gap-2.5">
+            <svg class="w-4 h-4 text-emerald-300 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
             <span>Confirm on WhatsApp</span>
           </button>
         </form>
+
+        <div class="mt-6 pt-5 border-t border-champagne/40">
+          <p class="font-sans text-[10px] uppercase tracking-[0.28em] text-blush-700 font-medium">Hosted By</p>
+          <p class="mt-1 font-serif text-2xl font-semibold text-blush-900">Fardin</p>
+          <a href="tel:+918100843549" class="inline-block mt-0.5 font-sans text-[12px] tracking-[0.2em] text-champagne-deep font-medium">+91 81008 43549</a>
+        </div>
       </section>
 
       <!-- =================================================================
@@ -1042,6 +1029,8 @@
         <p class="mt-0.5 font-sans text-[10px] uppercase tracking-[0.26em] text-blush-700">
           20 . 12 . 2026 &bull; 1:00 PM &bull; Kolkata
         </p>
+        <p class="mt-3 font-serif italic text-base text-blush-800">Hosted by Fardin</p>
+        <a href="tel:+918100843549" class="font-sans text-[11px] tracking-[0.2em] text-champagne-deep font-medium">+91 81008 43549</a>
       </footer>
 
     </div>
@@ -1648,27 +1637,19 @@
       const copyAddressText = document.getElementById('copy-address-text');
 
       if (copyAddressBtn) {
-        copyAddressBtn.addEventListener('click', () => {
-          const textarea = document.createElement('textarea');
-          textarea.value = FULL_VENUE_COPY;
-          textarea.style.position = 'fixed';
-          textarea.style.opacity = '0';
-          document.body.appendChild(textarea);
-          textarea.select();
-
-          try {
-            document.execCommand('copy');
-            showToast('Venue & address copied to clipboard');
-            if (copyAddressText) {
-              copyAddressText.textContent = 'Copied ✓';
-              setTimeout(() => {
-                copyAddressText.textContent = 'Copy Address';
-              }, 2400);
-            }
-          } catch (err) {
-            showToast(FULL_VENUE_COPY);
-          } finally {
-            document.body.removeChild(textarea);
+        copyAddressBtn.addEventListener('click', async () => {
+          let ok = false;
+          try { await navigator.clipboard.writeText(FULL_VENUE_COPY); ok = true; } catch (e) {
+            const t = document.createElement('textarea');
+            t.value = FULL_VENUE_COPY; t.style.cssText = 'position:fixed;opacity:0';
+            document.body.appendChild(t); t.select();
+            try { ok = document.execCommand('copy'); } catch (e2) {}
+            document.body.removeChild(t);
+          }
+          showToast(ok ? 'Venue & address copied' : FULL_VENUE_COPY);
+          if (ok && copyAddressText) {
+            copyAddressText.textContent = 'Copied ✓';
+            setTimeout(() => { copyAddressText.textContent = 'Copy Address'; }, 2400);
           }
         });
       }
@@ -1685,13 +1666,14 @@
             'VERSION:2.0',
             'PRODID:-//SK Firdousy & Md Ali Sareng//Engagement Ceremony//EN',
             'BEGIN:VEVENT',
+            'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z',
             'UID:firdousy-ali-20261220-1pm@engagement.invite',
             'SUMMARY:Engagement Ceremony & Lunch Reception: SK Firdousy & Md Ali Sareng',
             'DTSTART:20261220T073000Z',
             'DTEND:20261220T110000Z',
             'LOCATION:Tollygunge Adi Aurobindo Sangha\\, Block No. 3\\, Rajendra Prasad Colony\\, Tollygunge\\, Kolkata\\, West Bengal 700033',
             `URL:${EXACT_MAPS_URL}`,
-            `DESCRIPTION:Engagement Ceremony & Lunch Reception (1:00 PM Onwards) of SK Firdousy & Md Ali Sareng at Tollygunge Adi Aurobindo Sangha. Hosted by SK Fardin (+91 8100843549). Exact Google Maps Pin: ${EXACT_MAPS_URL}`,
+            `DESCRIPTION:Engagement Ceremony & Lunch Reception (1:00 PM onwards) of SK Firdousy & Md Ali Sareng at Tollygunge Adi Aurobindo Sangha. Hosted by Fardin (+91 81008 43549). Google Maps Pin: ${EXACT_MAPS_URL}`,
             'STATUS:CONFIRMED',
             'END:VEVENT',
             'END:VCALENDAR'
@@ -1711,24 +1693,42 @@
       }
 
       /* -------------------------------------------------------------------
-         8. WHATSAPP RSVP TO SK FARDIN (SHORT & SIMPLE MESSAGE)
+         8. WHATSAPP RSVP TO MD YEASIN SARENG (SHORT & RESPECTFUL MESSAGE)
          ------------------------------------------------------------------- */
+      const HOST_WA = '918100843549';
       const rsvpForm = document.getElementById('rsvp-form');
-
       if (rsvpForm) {
+        const input = document.getElementById('guest-name');
+        input.addEventListener('input', () => input.classList.remove('input-error'));
+
         rsvpForm.addEventListener('submit', (e) => {
           e.preventDefault();
-          const guestName = (document.getElementById('guest-name').value || '').trim();
-
-          const messageLines = [
-            "Hello Fardin! Confirming my presence for Firdousy & Ali's Engagement on Dec 20 at 1 PM."
-          ];
-          if (guestName) {
-            messageLines.push(`Name: ${guestName}`);
+          const guestName = (input.value || '').replace(/\s+/g, ' ').trim();
+          if (!guestName) {
+            input.classList.remove('input-error');
+            void input.offsetWidth;
+            input.classList.add('input-error');
+            showToast('Please enter your name first');
+            input.focus();
+            return;
           }
 
-          const whatsappUrl = `https://wa.me/918100843549?text=${encodeURIComponent(messageLines.join('\n'))}`;
-          window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+          const isHomie = /\b(ariyan|subhojit|avijit)\b/i.test(guestName);
+          const msg = isHomie
+            ? [
+                'Lord Fardin 👑',
+                `Ami ${guestName} — ami nischoi asbo!`,
+                'Tumi amar daddy 💦💦💦'
+              ].join('\n')
+            : [
+                'Assalamu Alaikum Fardin 🌸',
+                `I'm ${guestName} — would love to confirm my presence at SK Firdousy & Md Ali Sareng's engagement on 20 Dec at 1:00 PM. Thank you for the warm invite! 🤍`
+              ].join('\n');
+
+          const url = `https://wa.me/${HOST_WA}?text=${encodeURIComponent(msg)}`;
+          showToast('Opening WhatsApp…');
+          const w = window.open(url, '_blank', 'noopener,noreferrer');
+          if (!w) window.location.href = url;
         });
       }
     })();
